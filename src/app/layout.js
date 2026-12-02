@@ -14,7 +14,7 @@ const poppins = Poppins({
 
 export const metadata = {
   title: "Darshan Raj • Portfolio",
-  description: "Full-stack developer portfolio showcasing projects and blog.",
+  description: "Explore Darshan Raj's portfolio showcasing full-stack development expertise in React.js, Next.js, Node.js, NestJS, MongoDB, and AI integration using Google Vertex AI.",
 };
 
 export default function RootLayout({ children }) {

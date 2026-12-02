@@ -99,19 +99,24 @@ export default function ResumeSection() {
 
 const experience = [
   {
-    title: "FullStack Developer in Aithemis",
+    title: "Software Engineer at NeoSOFT",
+    period: "Aug 2025 — Oct 2026",
+    desc:"Designed and developed scalable backend services using Node.js, NestJS, and Express.js, while building responsive frontend applications using React.js and Next.js. Integrated Google Vertex AI to implement AI-powered features and improve application capabilities, contributing to a 20% increase in user engagement.",
+  },
+  {
+    title: "Full Stack Developer at Aithemis.AI",
     period: "May 2024 — Apr 2025",
-    desc: "Architected and implemented end-to-end microservices using Node.js, Express, and FastAPI on the backend, and React.js with Next.js on the frontend, driving a 20% increase in user engagement.",
+    desc: "Developed full-stack web applications using React.js, Next.js, Node.js, Express.js, and MongoDB. Built RESTful APIs, implemented frontend features, and integrated backend services to deliver scalable application solutions.",
   },
   {
-    title: "Front End Developer Intern in TechPranee",
+    title: "Frontend Developer Intern at TechPranee",
     period: "Jan 2024 — Mar 2024",
-    desc: "Built responsive, accessible UI components using React.js, Next.js, and Material-UI; collaborated with designers to implement pixel-perfect layouts and improved page load times by 35%.",
+    desc: "Developed responsive and accessible UI components using React.js, Next.js, and Material UI. Collaborated with designers to implement pixel-perfect layouts and optimized frontend performance, improving page load times by 35%.",
   },
   {
-    title: "Full Stack Developer Intern in Entri Elevate",
+    title: "Full Stack Developer Intern at Entri Elevate",
     period: "Dec 2022 — Oct 2023",
-    desc: "Developed interactive, real-time features using React.js with Tailwind CSS and Chakra UI, integrated Socket.io for live updates, and built RESTful APIs with Express.js, Node.js, and MongoDB.",
+    desc: "Developed interactive, real-time features using React.js, Tailwind CSS, and Chakra UI. Integrated Socket.IO for real-time updates and built RESTful APIs using Node.js, Express.js, and MongoDB.",
   },
 ];
 

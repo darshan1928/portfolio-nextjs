@@ -1,4 +1,3 @@
-// app/contacts/page.js
 
 import { EnvelopeIcon } from "@heroicons/react/24/outline";
 import { FaTwitter, FaLinkedin, FaGithub } from "react-icons/fa";
@@ -7,6 +6,7 @@ export const metadata = {
   title: "Contact • Darshan Raj",
   description: "Get in touch with Darshan Raj",
 };
+
 const CONTACTS = [
   {
     href: "mailto:darshanrajendran28@gmail.com",
@@ -38,51 +38,52 @@ export default function ContactPage() {
   return (
     <section
       id="contact"
-      className="
-    w-full
-    
-    text-[var(--primary-text)]
-    py-6
-  "
+      className="w-full min-w-0 overflow-x-hidden py-6 text-[var(--primary-text)]"
     >
-      <div className="max-w-[1140px] mx-auto px-4">
-        <h1 className="text-4xl md:text-5xl font-bold mb-5 text-start leading-tight">
-          <span className="text-[var(--secondary-text)]">Let’s Create</span>
-          <br />
-          <span className="text-[var(--secondary-text)]">Something&nbsp;</span>
-          <span className="text-[var(--primary-text)]">Amazing</span>
+      <div className="mx-auto w-full min-w-0 max-w-[1140px] px-4">
+
+        <h1 className="mb-8 text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
+          <span className="block text-[var(--secondary-text)]">
+            Let’s Create
+          </span>
+
+          <span className="block text-[var(--secondary-text)]">
+            Something{" "}
+            <span className="text-[var(--primary-text)]">
+              Amazing
+            </span>
+          </span>
         </h1>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+        <div className="grid min-w-0 grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
           {CONTACTS.map(({ href, title, description, Icon }) => (
             <a
               key={href}
               href={href}
               target={href.startsWith("http") ? "_blank" : undefined}
-              rel="noopener noreferrer"
+              rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
               className="
-            group
-            bg-[var(--secondary-bg)]
-            border border-[var(--secondary-bg-two)]
-            rounded-2xl
-            p-6
-            flex flex-col
-            hover:bg-[var(--secondary-bg-two)]
-            transition-colors duration-300
-            shadow-md
-            hover:shadow-lg
-          "
+                group flex min-w-0 flex-col rounded-2xl
+                border border-[var(--secondary-bg-two)]
+                bg-[var(--secondary-bg)] p-6
+                shadow-md transition-colors duration-300
+                hover:bg-[var(--secondary-bg-two)]
+                hover:shadow-lg
+              "
             >
-              <div className="text-[var(--primary-text)] mb-4">
+              <div className="mb-4 text-[var(--primary-text)]">
                 <Icon className="h-8 w-8" />
               </div>
-              <h2 className="text-2xl font-semibold mb-2 text-[var(--secondary-text)]">
+
+              <h2 className="mb-2 text-2xl font-semibold text-[var(--secondary-text)]">
                 {title}
               </h2>
-              <p className="flex-1 text-[var(--secondary-text)] mb-4">
+
+              <p className="mb-4 flex-1 text-[var(--secondary-text)]">
                 {description}
               </p>
-              <span className="text-sm text-[var(--secondary-text)] underline self-start transition-colors duration-300 group-hover:text-[var(--primary-text)]">
+
+              <span className="break-all text-sm text-[var(--secondary-text)] underline transition-colors duration-300 group-hover:text-[var(--primary-text)]">
                 {href.replace(/^.*?:\/\//, "")}
               </span>
             </a>
