@@ -102,7 +102,7 @@ export default function BlogPage() {
         <div className="mt-16 border-t border-white/10 pt-8">
           <p className="text-sm leading-7 text-gray-500">
             Not just about writing code. Sharing thoughts,
-            questioning trends, and exploring what's changing
+            questioning trends, and exploring What&apos;s changing
             in the world of technology.
           </p>
         </div>

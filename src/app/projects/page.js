@@ -15,7 +15,7 @@ export default function ProjectPage() {
           Something Great Is Coming
         </h1>
         <p className="text-lg text-gray-400">
-          I'm currently working on showcasing my projects.
+          I&apos;m currently working on showcasing my projects.
           Stay tuned for updates!
         </p>
       </div>
